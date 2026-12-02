@@ -1,0 +1,48 @@
+PERFIL DO GITHUB - PACOTE COMPLETO E EDITAVEL
+=============================================
+
+PASTAS
+------
+upload-github/   o que vai para o GitHub (suba TODOS estes arquivos):
+                 README.md, frame-top.svg, frame-linkedin.svg,
+                 frame-email.svg, frame-main.svg
+fontes/          os arquivos que voce edita, um por parte do perfil
+gerar.py         junta as fontes e recria os frame-*.svg
+gerar_stack.py   cria o painel [ STACK ] a partir de listas de texto
+gerar.bat        (Windows) roda os dois geradores com dois cliques
+gerar.sh         (Linux) a mesma coisa
+
+COMO EDITAR TUDO DE UMA VEZ
+---------------------------
+1. Abra a pasta "perfil-isaqrock" no VS Code.
+2. Edite os textos nos arquivos de "fontes":
+     header.svg       nome e frase do topo
+     btn-linkedin.svg texto do botao do LinkedIn
+     btn-email.svg    texto do botao de e-mail
+     sobre.svg        as 3 linhas do "Sobre mim"
+     agora.svg        os 5 itens do "Meu futuro" (textos e rotulos)
+     t-sobre.svg, t-futuro.svg, t-stack.svg   titulos das secoes
+     footer.svg       frase do rodape
+   Para mudar linguagens e ferramentas do STACK, edite as listas
+   "langs" e "tools" no comeco do arquivo gerar_stack.py
+   (nao edite o fontes/stack.svg, ele e recriado pelo gerar).
+3. De dois cliques em gerar.bat (precisa do Python instalado:
+   python.org). Isso recria os 4 arquivos frame-*.svg em upload-github.
+4. Suba todos os arquivos de upload-github no repositorio IsaqRock
+   (Add file > Upload files > Commit changes).
+
+SE NAO TIVER PYTHON
+-------------------
+Da para editar direto os arquivos de upload-github: abra o
+frame-main.svg (ou frame-top.svg), use Ctrl+F para achar o texto
+(ex.: "Sempre estudando") e troque. Os textos aparecem inteiros.
+
+ATENCAO
+-------
+- Se mudar o tamanho de algum texto, confira se ele cabe no painel.
+- O LinkedIn e o e-mail clicaveis ficam no upload-github/README.md
+  (links no inicio do arquivo).
+- Depois de subir, o GitHub pode levar uns minutos para atualizar
+  as imagens. Use Ctrl+F5.
+- Pode apagar do repositorio os arquivos antigos que nao estao mais
+  aqui (header.svg, divider.svg, sobre.svg, agora.svg etc.).

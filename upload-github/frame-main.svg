@@ -1,0 +1,340 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 1138" width="860" height="1138" role="img" aria-label="Perfil de Isaque Pereira Rocha"><defs><linearGradient id="mn-tail" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#00ff41" stop-opacity="0"/><stop offset="100%" stop-color="#00ff41" stop-opacity="0.9"/></linearGradient><filter id="mn-glow" x="-30%" y="-5%" width="160%" height="110%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><g id="mn-cA"><text class="mnm" font-size="11" fill="url(#mn-tail)"><tspan x="0" dy="0">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">{</tspan><tspan x="0" dy="13">;</tspan><tspan x="0" dy="13">&lt;</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">/</tspan><tspan x="0" dy="13">&gt;</tspan><tspan x="0" dy="13">=</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">+</tspan><tspan x="0" dy="13">}</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">*</tspan><tspan x="0" dy="13">:</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">#</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">(</tspan><tspan x="0" dy="13">)</tspan><tspan x="0" dy="13" fill="#d6ffe0">1</tspan></text></g><g id="mn-cB"><text class="mnm" font-size="11" fill="url(#mn-tail)"><tspan x="0" dy="0">/</tspan><tspan x="0" dy="13">&gt;</tspan><tspan x="0" dy="13">=</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">+</tspan><tspan x="0" dy="13">}</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">{</tspan><tspan x="0" dy="13">;</tspan><tspan x="0" dy="13">&lt;</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">*</tspan><tspan x="0" dy="13">:</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">#</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">(</tspan><tspan x="0" dy="13" fill="#d6ffe0">)</tspan></text></g><g id="mn-cC"><text class="mnm" font-size="11" fill="url(#mn-tail)"><tspan x="0" dy="0">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">*</tspan><tspan x="0" dy="13">:</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">#</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">{</tspan><tspan x="0" dy="13">;</tspan><tspan x="0" dy="13">&lt;</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">/</tspan><tspan x="0" dy="13">&gt;</tspan><tspan x="0" dy="13">=</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">+</tspan><tspan x="0" dy="13">}</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13" fill="#d6ffe0">0</tspan></text></g></defs><style>.mnm{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}.mnf{animation:mnfall linear infinite}@keyframes mnfall{from{transform:translateY(-200px)}to{transform:translateY(1158px)}}.mnflow{stroke-dasharray:3 12;animation:mnfl 2s linear infinite}@keyframes mnfl{to{stroke-dashoffset:-30}}.mnrun{stroke-dasharray:90 910;animation:mnrn 9s linear infinite}@keyframes mnrn{to{stroke-dashoffset:-1000}}.mntk{animation:mntb 3s ease-in-out infinite}@keyframes mntb{0%,100%{opacity:.25}50%{opacity:1}}</style><path d="M22,0 V1110 Q22,1130 42,1130 H818 Q838,1130 838,1110 V0" fill="none" stroke="#00ff41" stroke-opacity="0.3" stroke-width="1.5"/><path class="mnrun" d="M22,0 V1110 Q22,1130 42,1130 H818 Q838,1130 838,1110 V0" fill="none" stroke="#00ff41" stroke-width="2.5" stroke-linecap="round" pathLength="1000" filter="url(#mn-glow)"/><line class="mnflow" x1="22" y1="0" x2="22" y2="1110" stroke="#00ff41" stroke-opacity="0.8" stroke-width="1.5" stroke-linecap="round"/><line class="mnflow" x1="838" y1="0" x2="838" y2="1110" stroke="#00ff41" stroke-opacity="0.8" stroke-width="1.5" stroke-linecap="round"/><rect class="mntk" style="animation-delay:0.0s" x="18.5" y="36.5" width="7" height="7" fill="#00ff41" transform="rotate(45 22 40)"/><rect class="mntk" style="animation-delay:0.0s" x="834.5" y="36.5" width="7" height="7" fill="#00ff41" transform="rotate(45 838 40)"/><rect class="mntk" style="animation-delay:0.6s" x="18.5" y="156.5" width="7" height="7" fill="#00ff41" transform="rotate(45 22 160)"/><rect class="mntk" style="animation-delay:0.6s" x="834.5" y="156.5" width="7" height="7" fill="#00ff41" transform="rotate(45 838 160)"/><rect class="mntk" style="animation-delay:1.2s" x="18.5" y="276.5" width="7" height="7" fill="#00ff41" transform="rotate(45 22 280)"/><rect class="mntk" style="animation-delay:1.2s" x="834.5" y="276.5" width="7" height="7" fill="#00ff41" transform="rotate(45 838 280)"/><rect class="mntk" style="animation-delay:1.8s" x="18.5" y="396.5" width="7" height="7" fill="#00ff41" transform="rotate(45 22 400)"/><rect class="mntk" style="animation-delay:1.8s" x="834.5" y="396.5" width="7" height="7" fill="#00ff41" transform="rotate(45 838 400)"/><rect class="mntk" style="animation-delay:2.4s" x="18.5" y="516.5" width="7" height="7" fill="#00ff41" transform="rotate(45 22 520)"/><rect class="mntk" style="animation-delay:2.4s" x="834.5" y="516.5" width="7" height="7" fill="#00ff41" transform="rotate(45 838 520)"/><rect class="mntk" style="animation-delay:0.0s" x="18.5" y="636.5" width="7" height="7" fill="#00ff41" transform="rotate(45 22 640)"/><rect class="mntk" style="animation-delay:0.0s" x="834.5" y="636.5" width="7" height="7" fill="#00ff41" transform="rotate(45 838 640)"/><rect class="mntk" style="animation-delay:0.6s" x="18.5" y="756.5" width="7" height="7" fill="#00ff41" transform="rotate(45 22 760)"/><rect class="mntk" style="animation-delay:0.6s" x="834.5" y="756.5" width="7" height="7" fill="#00ff41" transform="rotate(45 838 760)"/><rect class="mntk" style="animation-delay:1.2s" x="18.5" y="876.5" width="7" height="7" fill="#00ff41" transform="rotate(45 22 880)"/><rect class="mntk" style="animation-delay:1.2s" x="834.5" y="876.5" width="7" height="7" fill="#00ff41" transform="rotate(45 838 880)"/><rect class="mntk" style="animation-delay:1.8s" x="18.5" y="996.5" width="7" height="7" fill="#00ff41" transform="rotate(45 22 1000)"/><rect class="mntk" style="animation-delay:1.8s" x="834.5" y="996.5" width="7" height="7" fill="#00ff41" transform="rotate(45 838 1000)"/><g opacity="0.65"><use href="#mn-cA" x="3" class="mnf" style="animation-duration:48.1s;animation-delay:-4.4s"/><use href="#mn-cC" x="3" class="mnf" style="animation-duration:61.3s;animation-delay:-26.3s"/><use href="#mn-cB" x="840" class="mnf" style="animation-duration:52.5s;animation-delay:-13.1s"/><use href="#mn-cA" x="840" class="mnf" style="animation-duration:70.0s;animation-delay:-39.4s"/></g><svg x="40.00" y="4.00" width="780.00" height="21.77" viewBox="0 0 860 24">
+  <style>
+    .z4-m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+    .z4-s{animation:z4-scD 1.5s linear infinite}
+    @keyframes z4-scD{to{transform:translateX(56px)}}
+  </style>
+  <defs>
+    <linearGradient id="z4-d-f" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.12" stop-color="#fff"/>
+      <stop offset="0.88" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="z4-d-m"><rect width="860" height="24" fill="url(#z4-d-f)"/></mask>
+  </defs>
+  <g mask="url(#z4-d-m)">
+    <line x1="0" y1="2" x2="860" y2="2" stroke="#00ff41" stroke-opacity="0.3"/>
+    <line x1="0" y1="22" x2="860" y2="22" stroke="#00ff41" stroke-opacity="0.3"/>
+    <g class="z4-s">
+      <text class="z4-m" x="-56" y="16" font-size="11" fill="#00ff41" fill-opacity="0.85" textLength="1008" lengthAdjust="spacing">011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001</text>
+    </g>
+  </g>
+</svg><svg x="250.00" y="31.77" width="360.00" height="44.00" viewBox="0 0 360 44">
+  
+  <style>
+    .z5-m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+    .z5-b{animation:z5-bT 1s steps(1) infinite}
+    @keyframes z5-bT{50%{opacity:0}}
+  </style>
+  <defs>
+    <filter id="z5-t-g" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <text class="z5-m" x="126" y="29" font-size="20" font-weight="700" fill="#00ff41" textLength="108" lengthAdjust="spacingAndGlyphs" filter="url(#z5-t-g)">[ STACK ]</text>
+  <rect class="z5-b" x="240" y="12" width="10" height="20" fill="#00ff41"/>
+</svg><svg x="40.00" y="79.77" width="780.00" height="244.88" viewBox="0 0 860 270">
+  
+  <style>
+    .z6-m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+    .z6-c{animation:z6-fallS linear infinite}
+    @keyframes z6-fallS{from{transform:translateY(-150px)}to{transform:translateY(270px)}}
+    .z6-run{stroke-dasharray:110 890;animation:z6-runS 8s linear infinite}
+    @keyframes z6-runS{to{stroke-dashoffset:-1000}}
+    .z6-cur{animation:z6-curS 1s steps(1) infinite}
+    @keyframes z6-curS{50%{opacity:0}}
+  </style>
+  <defs>
+    <clipPath id="z6-s-clip"><rect x="1" y="1" width="858" height="268" rx="16"/></clipPath>
+    <linearGradient id="z6-s-tail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#00ff41" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="z6-s-glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="z6-s-A"><text class="z6-m" font-size="14" fill="url(#z6-s-tail)"><tspan x="0" dy="0">0</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">{</tspan><tspan x="0" dy="16">;</tspan><tspan x="0" dy="16">&lt;</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">/</tspan><tspan x="0" dy="16">&gt;</tspan><tspan x="0" dy="16">=</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">+</tspan><tspan x="0" dy="16">}</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16" fill="#d6ffe0">0</tspan></text></g><g id="z6-s-B"><text class="z6-m" font-size="14" fill="url(#z6-s-tail)"><tspan x="0" dy="0">/</tspan><tspan x="0" dy="16">&gt;</tspan><tspan x="0" dy="16">=</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">+</tspan><tspan x="0" dy="16">}</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">{</tspan><tspan x="0" dy="16">;</tspan><tspan x="0" dy="16">&lt;</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16" fill="#d6ffe0">0</tspan></text></g><g id="z6-s-C"><text class="z6-m" font-size="14" fill="url(#z6-s-tail)"><tspan x="0" dy="0">1</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">*</tspan><tspan x="0" dy="16">:</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">#</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">{</tspan><tspan x="0" dy="16">;</tspan><tspan x="0" dy="16">&lt;</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16" fill="#d6ffe0">0</tspan></text></g>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="268" rx="16" fill="#0b110d"/>
+  <g clip-path="url(#z6-s-clip)" opacity="0.28"><use href="#z6-s-A" x="400" class="z6-c" style="animation-duration:8s;animation-delay:-1s"/><use href="#z6-s-B" x="415" class="z6-c" style="animation-duration:10s;animation-delay:-4s"/><use href="#z6-s-C" x="835" class="z6-c" style="animation-duration:7s;animation-delay:-2s"/><use href="#z6-s-A" x="815" class="z6-c" style="animation-duration:9s;animation-delay:-6s"/><use href="#z6-s-B" x="20" class="z6-c" style="animation-duration:9s;animation-delay:-3s"/><use href="#z6-s-C" x="800" class="z6-c" style="animation-duration:11s;animation-delay:-5s"/></g>
+  <rect x="1" y="1" width="858" height="268" rx="16" fill="none" stroke="#00ff41" stroke-opacity="0.22"/>
+  <rect class="z6-run" x="1" y="1" width="858" height="268" rx="16" fill="none" stroke="#00ff41" stroke-width="2.5" stroke-linecap="round" pathLength="1000" filter="url(#z6-s-glow)"/>
+
+  <circle cx="30" cy="22" r="5" fill="#00ff41" fill-opacity="0.9"/>
+  <circle cx="50" cy="22" r="5" fill="#00ff41" fill-opacity="0.5"/>
+  <circle cx="70" cy="22" r="5" fill="#00ff41" fill-opacity="0.25"/>
+  <text class="z6-m" x="96" y="26" font-size="12" fill="#5fa874">stack.sh</text>
+  <line x1="1" y1="40" x2="859" y2="40" stroke="#00ff41" stroke-opacity="0.18"/>
+
+  <line x1="430" y1="56" x2="430" y2="246" stroke="#00ff41" stroke-opacity="0.2" stroke-dasharray="3 6"/>
+  <text class="z6-m" x="40" y="66" font-size="13" font-weight="700" fill="#00ff41">&gt; linguagens</text>
+  <text class="z6-m" x="456" y="66" font-size="13" font-weight="700" fill="#00ff41">&gt; ferramentas</text>
+
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.040;0.070;0.93;1" dur="16s" repeatCount="indefinite"/><rect x="40" y="85" width="9" height="9" rx="2" fill="#E34F26"/><text class="z6-m" x="60" y="94" font-size="13" font-weight="700" fill="#d6ffe0">HTML</text><text class="z6-m" x="150" y="94" font-size="12" fill="#7fdc96">estrutura de sites e sistemas</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.085;0.115;0.93;1" dur="16s" repeatCount="indefinite"/><rect x="40" y="113" width="9" height="9" rx="2" fill="#33A9DC"/><text class="z6-m" x="60" y="122" font-size="13" font-weight="700" fill="#d6ffe0">CSS</text><text class="z6-m" x="150" y="122" font-size="12" fill="#7fdc96">estilo, layout e responsividade</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.130;0.160;0.93;1" dur="16s" repeatCount="indefinite"/><rect x="40" y="141" width="9" height="9" rx="2" fill="#F7DF1E"/><text class="z6-m" x="60" y="150" font-size="13" font-weight="700" fill="#d6ffe0">JavaScript</text><text class="z6-m" x="150" y="150" font-size="12" fill="#7fdc96">lógica, interações e APIs</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.175;0.205;0.93;1" dur="16s" repeatCount="indefinite"/><rect x="40" y="169" width="9" height="9" rx="2" fill="#FFD43B"/><text class="z6-m" x="60" y="178" font-size="13" font-weight="700" fill="#d6ffe0">Python</text><text class="z6-m" x="150" y="178" font-size="12" fill="#7fdc96">scripts e automações</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.220;0.250;0.93;1" dur="16s" repeatCount="indefinite"/><rect x="40" y="197" width="9" height="9" rx="2" fill="#F29111"/><text class="z6-m" x="60" y="206" font-size="13" font-weight="700" fill="#d6ffe0">SQL</text><text class="z6-m" x="150" y="206" font-size="12" fill="#7fdc96">banco e gerenciamento de dados</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.265;0.295;0.93;1" dur="16s" repeatCount="indefinite"/><text class="z6-m" x="456" y="92" font-size="13" fill="#00ff41">&gt;</text><text class="z6-m" x="472" y="92" font-size="13" font-weight="700" fill="#d6ffe0">Git / GitHub</text><text class="z6-m" x="636" y="92" font-size="11.5" fill="#7fdc96">versionamento</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.310;0.340;0.93;1" dur="16s" repeatCount="indefinite"/><text class="z6-m" x="456" y="114" font-size="13" fill="#00ff41">&gt;</text><text class="z6-m" x="472" y="114" font-size="13" font-weight="700" fill="#d6ffe0">Vercel</text><text class="z6-m" x="636" y="114" font-size="11.5" fill="#7fdc96">deploy de sites</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.355;0.385;0.93;1" dur="16s" repeatCount="indefinite"/><text class="z6-m" x="456" y="136" font-size="13" fill="#00ff41">&gt;</text><text class="z6-m" x="472" y="136" font-size="13" font-weight="700" fill="#d6ffe0">Firebase / Supabase</text><text class="z6-m" x="636" y="136" font-size="11.5" fill="#7fdc96">banco e autenticação</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.400;0.430;0.93;1" dur="16s" repeatCount="indefinite"/><text class="z6-m" x="456" y="158" font-size="13" fill="#00ff41">&gt;</text><text class="z6-m" x="472" y="158" font-size="13" font-weight="700" fill="#d6ffe0">Node.js</text><text class="z6-m" x="636" y="158" font-size="11.5" fill="#7fdc96">JavaScript no servidor</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.445;0.475;0.93;1" dur="16s" repeatCount="indefinite"/><text class="z6-m" x="456" y="180" font-size="13" fill="#00ff41">&gt;</text><text class="z6-m" x="472" y="180" font-size="13" font-weight="700" fill="#d6ffe0">VS Code</text><text class="z6-m" x="636" y="180" font-size="11.5" fill="#7fdc96">editor de código</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.490;0.520;0.93;1" dur="16s" repeatCount="indefinite"/><text class="z6-m" x="456" y="202" font-size="13" fill="#00ff41">&gt;</text><text class="z6-m" x="472" y="202" font-size="13" font-weight="700" fill="#d6ffe0">OBS Studio</text><text class="z6-m" x="636" y="202" font-size="11.5" fill="#7fdc96">transmissões ao vivo</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.535;0.565;0.93;1" dur="16s" repeatCount="indefinite"/><text class="z6-m" x="456" y="224" font-size="13" fill="#00ff41">&gt;</text><text class="z6-m" x="472" y="224" font-size="13" font-weight="700" fill="#d6ffe0">APIs REST</text><text class="z6-m" x="636" y="224" font-size="11.5" fill="#7fdc96">integração de sistemas</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.580;0.610;0.93;1" dur="16s" repeatCount="indefinite"/><text class="z6-m" x="456" y="246" font-size="13" fill="#00ff41">&gt;</text><text class="z6-m" x="472" y="246" font-size="13" font-weight="700" fill="#d6ffe0">Flatpak / Linux</text><text class="z6-m" x="636" y="246" font-size="11.5" fill="#7fdc96">ambiente e apps</text></g>
+
+  <text class="z6-m" x="40" y="242" font-size="14" fill="#00ff41">&gt;</text>
+  <rect class="z6-cur" x="56" y="230" width="9" height="15" fill="#00ff41"/>
+</svg><svg x="40.00" y="332.65" width="780.00" height="21.77" viewBox="0 0 860 24">
+  <style>
+    .z7-m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+    .z7-s{animation:z7-scD 1.5s linear infinite}
+    @keyframes z7-scD{to{transform:translateX(56px)}}
+  </style>
+  <defs>
+    <linearGradient id="z7-d-f" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.12" stop-color="#fff"/>
+      <stop offset="0.88" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="z7-d-m"><rect width="860" height="24" fill="url(#z7-d-f)"/></mask>
+  </defs>
+  <g mask="url(#z7-d-m)">
+    <line x1="0" y1="2" x2="860" y2="2" stroke="#00ff41" stroke-opacity="0.3"/>
+    <line x1="0" y1="22" x2="860" y2="22" stroke="#00ff41" stroke-opacity="0.3"/>
+    <g class="z7-s">
+      <text class="z7-m" x="-56" y="16" font-size="11" fill="#00ff41" fill-opacity="0.85" textLength="1008" lengthAdjust="spacing">011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001</text>
+    </g>
+  </g>
+</svg><svg x="250.00" y="360.42" width="360.00" height="44.00" viewBox="0 0 360 44">
+  
+  <style>
+    .z8-m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+    .z8-b{animation:z8-bT 1s steps(1) infinite}
+    @keyframes z8-bT{50%{opacity:0}}
+  </style>
+  <defs>
+    <filter id="z8-t-g" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <text class="z8-m" x="102" y="29" font-size="20" font-weight="700" fill="#00ff41" textLength="156" lengthAdjust="spacingAndGlyphs" filter="url(#z8-t-g)">[ SOBRE MIM ]</text>
+  <rect class="z8-b" x="264" y="12" width="10" height="20" fill="#00ff41"/>
+</svg><svg x="40.00" y="408.42" width="780.00" height="163.26" viewBox="0 0 860 180">
+  
+  <style>
+    .z9-m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+    .z9-c{animation:z9-fallS linear infinite}
+    @keyframes z9-fallS{from{transform:translateY(-140px)}to{transform:translateY(190px)}}
+    .z9-run{stroke-dasharray:110 890;animation:z9-runS 7s linear infinite}
+    @keyframes z9-runS{to{stroke-dashoffset:-1000}}
+    .z9-cur{animation:z9-curS 1s steps(1) infinite}
+    @keyframes z9-curS{50%{opacity:0}}
+  </style>
+  <defs>
+    <clipPath id="z9-s-clip"><rect x="1" y="1" width="858" height="178" rx="16"/></clipPath>
+    <linearGradient id="z9-s-tail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#00ff41" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="z9-s-glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="z9-s-A"><text class="z9-m" font-size="14" fill="url(#z9-s-tail)"><tspan x="0" dy="0">0</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">{</tspan><tspan x="0" dy="16">;</tspan><tspan x="0" dy="16">&lt;</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16" fill="#d6ffe0">0</tspan></text></g>
+    <g id="z9-s-B"><text class="z9-m" font-size="14" fill="url(#z9-s-tail)"><tspan x="0" dy="0">/</tspan><tspan x="0" dy="16">&gt;</tspan><tspan x="0" dy="16">=</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">+</tspan><tspan x="0" dy="16" fill="#d6ffe0">}</tspan></text></g>
+    <g id="z9-s-C"><text class="z9-m" font-size="14" fill="url(#z9-s-tail)"><tspan x="0" dy="0">1</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">*</tspan><tspan x="0" dy="16">:</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16" fill="#d6ffe0">#</tspan></text></g>
+    <clipPath id="z9-s-c1"><rect x="40" y="56" width="0" height="26"><animate attributeName="width" values="0;0;560;560;0" keyTimes="0;0.02;0.2;0.92;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="z9-s-c2"><rect x="40" y="86" width="0" height="26"><animate attributeName="width" values="0;0;560;560;0" keyTimes="0;0.2;0.4;0.92;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="z9-s-c3"><rect x="40" y="116" width="0" height="26"><animate attributeName="width" values="0;0;560;560;0" keyTimes="0;0.4;0.6;0.92;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="178" rx="16" fill="#0b110d"/>
+  <g clip-path="url(#z9-s-clip)" opacity="0.3">
+    <use href="#z9-s-A" x="660" class="z9-c" style="animation-duration:7s;animation-delay:-1s"/>
+    <use href="#z9-s-B" x="700" class="z9-c" style="animation-duration:9s;animation-delay:-4s"/>
+    <use href="#z9-s-C" x="740" class="z9-c" style="animation-duration:6s;animation-delay:-2s"/>
+    <use href="#z9-s-A" x="780" class="z9-c" style="animation-duration:8s;animation-delay:-6s"/>
+    <use href="#z9-s-B" x="820" class="z9-c" style="animation-duration:7s;animation-delay:-3s"/>
+    <use href="#z9-s-C" x="620" class="z9-c" style="animation-duration:9s;animation-delay:-5s"/>
+    <use href="#z9-s-A" x="580" class="z9-c" style="animation-duration:6s;animation-delay:-0.5s"/>
+    <use href="#z9-s-B" x="540" class="z9-c" style="animation-duration:8s;animation-delay:-2.5s"/>
+  </g>
+  <rect x="1" y="1" width="858" height="178" rx="16" fill="none" stroke="#00ff41" stroke-opacity="0.22"/>
+  <rect class="z9-run" x="1" y="1" width="858" height="178" rx="16" fill="none" stroke="#00ff41" stroke-width="2.5" stroke-linecap="round" pathLength="1000" filter="url(#z9-s-glow)"/>
+
+  <circle cx="30" cy="22" r="5" fill="#00ff41" fill-opacity="0.9"/>
+  <circle cx="50" cy="22" r="5" fill="#00ff41" fill-opacity="0.5"/>
+  <circle cx="70" cy="22" r="5" fill="#00ff41" fill-opacity="0.25"/>
+  <text class="z9-m" x="96" y="26" font-size="12" fill="#5fa874">sobre_mim.sh</text>
+  <line x1="1" y1="40" x2="859" y2="40" stroke="#00ff41" stroke-opacity="0.18"/>
+
+  <g class="z9-m" font-size="16">
+    <text x="40" y="75" clip-path="url(#z9-s-c1)"><tspan fill="#00ff41">&gt; </tspan><tspan fill="#d6ffe0">Sempre estudando algo novo</tspan></text>
+    <text x="40" y="105" clip-path="url(#z9-s-c2)"><tspan fill="#00ff41">&gt; </tspan><tspan fill="#d6ffe0">Foco atual em JavaScript e TypeScript</tspan></text>
+    <text x="40" y="135" clip-path="url(#z9-s-c3)"><tspan fill="#00ff41">&gt; </tspan><tspan fill="#d6ffe0">Aberto a ideias, parcerias e feedback</tspan></text>
+    <text x="40" y="165" fill="#00ff41">&gt;</text>
+  </g>
+  <rect class="z9-cur" x="62" y="152" width="9" height="16" fill="#00ff41"/>
+</svg><svg x="40.00" y="579.67" width="780.00" height="21.77" viewBox="0 0 860 24">
+  <style>
+    .z10-m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+    .z10-s{animation:z10-scD 1.5s linear infinite}
+    @keyframes z10-scD{to{transform:translateX(56px)}}
+  </style>
+  <defs>
+    <linearGradient id="z10-d-f" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.12" stop-color="#fff"/>
+      <stop offset="0.88" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="z10-d-m"><rect width="860" height="24" fill="url(#z10-d-f)"/></mask>
+  </defs>
+  <g mask="url(#z10-d-m)">
+    <line x1="0" y1="2" x2="860" y2="2" stroke="#00ff41" stroke-opacity="0.3"/>
+    <line x1="0" y1="22" x2="860" y2="22" stroke="#00ff41" stroke-opacity="0.3"/>
+    <g class="z10-s">
+      <text class="z10-m" x="-56" y="16" font-size="11" fill="#00ff41" fill-opacity="0.85" textLength="1008" lengthAdjust="spacing">011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001</text>
+    </g>
+  </g>
+</svg><svg x="250.00" y="607.44" width="360.00" height="44.00" viewBox="0 0 360 44">
+  
+  <style>
+    .z11-m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+    .z11-b{animation:z11-bT 1s steps(1) infinite}
+    @keyframes z11-bT{50%{opacity:0}}
+  </style>
+  <defs>
+    <filter id="z11-t-g" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <text class="z11-m" x="96" y="29" font-size="20" font-weight="700" fill="#00ff41" textLength="168" lengthAdjust="spacingAndGlyphs" filter="url(#z11-t-g)">[ MEU FUTURO ]</text>
+  <rect class="z11-b" x="270" y="12" width="10" height="20" fill="#00ff41"/>
+</svg><svg x="40.00" y="655.44" width="780.00" height="380.93" viewBox="0 0 860 420">
+  
+  <style>
+    .z12-m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+    .z12-c{animation:z12-fallA linear infinite}
+    @keyframes z12-fallA{from{transform:translateY(-140px)}to{transform:translateY(450px)}}
+    .z12-run{stroke-dasharray:110 890;animation:z12-runA 9s linear infinite}
+    @keyframes z12-runA{to{stroke-dashoffset:-1000}}
+    .z12-pl{stroke-dasharray:14 86;animation:z12-plA 4s linear infinite}
+    @keyframes z12-plA{to{stroke-dashoffset:-100}}
+    .z12-hl{animation:z12-hlA 3s ease-in-out infinite}
+    @keyframes z12-hlA{0%,100%{stroke-opacity:.15}50%{stroke-opacity:.7}}
+    .z12-fl{stroke-dasharray:3 12;animation:z12-flA 2s linear infinite}
+    @keyframes z12-flA{to{stroke-dashoffset:-30}}
+  </style>
+  <defs>
+    <clipPath id="z12-a-clip"><rect x="1" y="1" width="858" height="418" rx="20"/></clipPath>
+    <linearGradient id="z12-a-tail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#00ff41" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="z12-a-glow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="z12-a-A"><text class="z12-m" font-size="14" fill="url(#z12-a-tail)"><tspan x="0" dy="0">0</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">{</tspan><tspan x="0" dy="16">;</tspan><tspan x="0" dy="16">&lt;</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16" fill="#d6ffe0">0</tspan></text></g>
+    <g id="z12-a-B"><text class="z12-m" font-size="14" fill="url(#z12-a-tail)"><tspan x="0" dy="0">/</tspan><tspan x="0" dy="16">&gt;</tspan><tspan x="0" dy="16">=</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">+</tspan><tspan x="0" dy="16" fill="#d6ffe0">}</tspan></text></g>
+    <g id="z12-a-C"><text class="z12-m" font-size="14" fill="url(#z12-a-tail)"><tspan x="0" dy="0">1</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">*</tspan><tspan x="0" dy="16">:</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16" fill="#d6ffe0">#</tspan></text></g>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="418" rx="20" fill="#0b110d"/>
+  <g clip-path="url(#z12-a-clip)" opacity="0.3">
+    <use href="#z12-a-A" x="14" class="z12-c" style="animation-duration:9s;animation-delay:-1s"/>
+    <use href="#z12-a-B" x="60" class="z12-c" style="animation-duration:11s;animation-delay:-5s"/>
+    <use href="#z12-a-C" x="410" class="z12-c" style="animation-duration:8s;animation-delay:-2s"/>
+    <use href="#z12-a-A" x="450" class="z12-c" style="animation-duration:12s;animation-delay:-7s"/>
+    <use href="#z12-a-B" x="836" class="z12-c" style="animation-duration:9s;animation-delay:-3s"/>
+    <use href="#z12-a-C" x="800" class="z12-c" style="animation-duration:10s;animation-delay:-6s"/>
+    <use href="#z12-a-A" x="24" class="z12-c" style="animation-duration:12s;animation-delay:-9s"/>
+    <use href="#z12-a-B" x="420" class="z12-c" style="animation-duration:10s;animation-delay:-4s"/>
+  </g>
+  <rect x="1" y="1" width="858" height="418" rx="20" fill="none" stroke="#00ff41" stroke-opacity="0.22"/>
+  <rect class="z12-run" x="1" y="1" width="858" height="418" rx="20" fill="none" stroke="#00ff41" stroke-width="2.5" stroke-linecap="round" pathLength="1000" filter="url(#z12-a-glow)"/>
+
+  <line x1="430" y1="16" x2="430" y2="404" stroke="#00ff41" stroke-opacity="0.18" stroke-width="1.5"/>
+  <line class="z12-fl" x1="430" y1="16" x2="430" y2="404" stroke="#00ff41" stroke-opacity="0.8" stroke-width="1.5" stroke-linecap="round"/>
+
+  <g stroke="#00ff41" stroke-opacity="0.4">
+    <line x1="390" y1="50" x2="421" y2="50"/><line x1="439" y1="130" x2="470" y2="130"/>
+    <line x1="390" y1="210" x2="421" y2="210"/><line x1="439" y1="290" x2="470" y2="290"/>
+    <line x1="390" y1="370" x2="421" y2="370"/>
+  </g>
+
+  <g fill="none" stroke="#00ff41" stroke-width="1.5">
+    <circle class="z12-hl" cx="430" cy="50" r="10"/>
+    <circle class="z12-hl" cx="430" cy="130" r="10" style="animation-delay:0.6s"/>
+    <circle class="z12-hl" cx="430" cy="210" r="10" style="animation-delay:1.2s"/>
+    <circle class="z12-hl" cx="430" cy="290" r="10" style="animation-delay:1.8s"/>
+    <circle class="z12-hl" cx="430" cy="370" r="10" style="animation-delay:2.4s"/>
+  </g>
+  <g fill="#00ff41">
+    <circle cx="430" cy="50" r="5"/><circle cx="430" cy="130" r="5"/><circle cx="430" cy="210" r="5"/><circle cx="430" cy="290" r="5"/><circle cx="430" cy="370" r="5"/>
+  </g>
+
+  <g fill="#0d1117" stroke="#00ff41" stroke-opacity="0.28">
+    <rect x="40" y="20" width="350" height="60" rx="30"/>
+    <rect x="470" y="100" width="350" height="60" rx="30"/>
+    <rect x="40" y="180" width="350" height="60" rx="30"/>
+    <rect x="470" y="260" width="350" height="60" rx="30"/>
+    <rect x="40" y="340" width="350" height="60" rx="30"/>
+  </g>
+
+  <g fill="none" stroke="#00ff41" stroke-width="2" stroke-linecap="round" filter="url(#z12-a-glow)">
+    <rect class="z12-pl" x="40" y="20" width="350" height="60" rx="30" pathLength="100"/>
+    <rect class="z12-pl" x="470" y="100" width="350" height="60" rx="30" pathLength="100" style="animation-delay:-0.8s"/>
+    <rect class="z12-pl" x="40" y="180" width="350" height="60" rx="30" pathLength="100" style="animation-delay:-1.6s"/>
+    <rect class="z12-pl" x="470" y="260" width="350" height="60" rx="30" pathLength="100" style="animation-delay:-2.4s"/>
+    <rect class="z12-pl" x="40" y="340" width="350" height="60" rx="30" pathLength="100" style="animation-delay:-3.2s"/>
+  </g>
+
+  <g fill="#00ff41" fill-opacity="0.12" stroke="#00ff41" stroke-opacity="0.35">
+    <circle cx="70" cy="50" r="20"/><circle cx="500" cy="130" r="20"/><circle cx="70" cy="210" r="20"/><circle cx="500" cy="290" r="20"/><circle cx="70" cy="370" r="20"/>
+  </g>
+
+  <g class="z12-m" text-anchor="middle" font-size="13" font-weight="700" fill="#00ff41">
+    <text x="70" y="55">&lt;/&gt;</text>
+    <text x="500" y="135">{ }</text>
+    <text x="70" y="216" font-size="18">♪</text>
+    <text x="500" y="296" font-size="18">♠</text>
+    <text x="70" y="376" font-size="16">@</text>
+  </g>
+
+  <g class="z12-m" font-size="11" font-weight="700" fill="#00ff41" letter-spacing="1.5">
+    <text x="104" y="46">// CONSTRUINDO</text>
+    <text x="534" y="126">// ESTUDANDO</text>
+    <text x="104" y="206">// OUVINDO</text>
+    <text x="534" y="286">// JOGANDO</text>
+    <text x="104" y="366">// PROCURANDO</text>
+  </g>
+
+  <g class="z12-m" font-size="13" fill="#d6ffe0">
+    <text x="104" y="64">Sites, jogos e ferramentas</text>
+    <text x="534" y="144">TypeScript e lógica para jogos</text>
+    <text x="104" y="224">Playlist de foco para codar</text>
+    <text x="534" y="304">Jogos de cartas e estratégia</text>
+    <text x="104" y="384">Parcerias, feedback e projetos</text>
+  </g>
+</svg><svg x="40.00" y="1044.37" width="780.00" height="21.77" viewBox="0 0 860 24">
+  <style>
+    .z13-m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+    .z13-s{animation:z13-scD 1.5s linear infinite}
+    @keyframes z13-scD{to{transform:translateX(56px)}}
+  </style>
+  <defs>
+    <linearGradient id="z13-d-f" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.12" stop-color="#fff"/>
+      <stop offset="0.88" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="z13-d-m"><rect width="860" height="24" fill="url(#z13-d-f)"/></mask>
+  </defs>
+  <g mask="url(#z13-d-m)">
+    <line x1="0" y1="2" x2="860" y2="2" stroke="#00ff41" stroke-opacity="0.3"/>
+    <line x1="0" y1="22" x2="860" y2="22" stroke="#00ff41" stroke-opacity="0.3"/>
+    <g class="z13-s">
+      <text class="z13-m" x="-56" y="16" font-size="11" fill="#00ff41" fill-opacity="0.85" textLength="1008" lengthAdjust="spacing">011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001011010010110100101101001</text>
+    </g>
+  </g>
+</svg><svg x="220.00" y="1072.14" width="420.00" height="30.00" viewBox="0 0 420 30">
+  
+  <style>
+    .z14-m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+    .z14-b{animation:z14-bF 1s steps(1) infinite}
+    @keyframes z14-bF{50%{opacity:0}}
+  </style>
+  <text class="z14-m" x="210" y="19" text-anchor="middle" font-size="13" textLength="300" lengthAdjust="spacing"><tspan fill="#00ff41">&gt; </tspan><tspan fill="#7fdc96">feito com café e muito console.log()</tspan></text>
+  <rect class="z14-b" x="364" y="7" width="8" height="15" fill="#00ff41"/>
+</svg></svg>

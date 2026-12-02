@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 44" width="290" height="44" role="img" aria-labelledby="bt">
+  <title id="bt">LinkedIn de Isaque Pereira</title>
+  <style>
+    .m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+    .pl{stroke-dasharray:18 82;animation:plB 4s linear infinite}
+    @keyframes plB{to{stroke-dashoffset:-100}}
+  </style>
+  <defs>
+    <filter id="b-g" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="1" y="1" width="288" height="42" rx="21" fill="#0b110d" stroke="#00ff41" stroke-opacity="0.3"/>
+  <rect class="pl" x="1" y="1" width="288" height="42" rx="21" fill="none" stroke="#00ff41" stroke-width="2" stroke-linecap="round" pathLength="100" filter="url(#b-g)"/>
+  <text class="m" x="145" y="27" text-anchor="middle" font-size="13"><tspan fill="#00ff41">&gt; </tspan><tspan fill="#d6ffe0">linkedin/isaque-pereira</tspan></text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 243" width="860" height="243" role="img" aria-label="Perfil de Isaque Pereira Rocha"><defs><linearGradient id="tp-tail" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#00ff41" stop-opacity="0"/><stop offset="100%" stop-color="#00ff41" stop-opacity="0.9"/></linearGradient><filter id="tp-glow" x="-30%" y="-5%" width="160%" height="110%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><g id="tp-cA"><text class="tpm" font-size="11" fill="url(#tp-tail)"><tspan x="0" dy="0">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">{</tspan><tspan x="0" dy="13">;</tspan><tspan x="0" dy="13">&lt;</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">/</tspan><tspan x="0" dy="13">&gt;</tspan><tspan x="0" dy="13">=</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">+</tspan><tspan x="0" dy="13">}</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">*</tspan><tspan x="0" dy="13">:</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">#</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">(</tspan><tspan x="0" dy="13">)</tspan><tspan x="0" dy="13" fill="#d6ffe0">1</tspan></text></g><g id="tp-cB"><text class="tpm" font-size="11" fill="url(#tp-tail)"><tspan x="0" dy="0">/</tspan><tspan x="0" dy="13">&gt;</tspan><tspan x="0" dy="13">=</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">+</tspan><tspan x="0" dy="13">}</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">{</tspan><tspan x="0" dy="13">;</tspan><tspan x="0" dy="13">&lt;</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">*</tspan><tspan x="0" dy="13">:</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">#</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">(</tspan><tspan x="0" dy="13" fill="#d6ffe0">)</tspan></text></g><g id="tp-cC"><text class="tpm" font-size="11" fill="url(#tp-tail)"><tspan x="0" dy="0">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">*</tspan><tspan x="0" dy="13">:</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">#</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">{</tspan><tspan x="0" dy="13">;</tspan><tspan x="0" dy="13">&lt;</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">/</tspan><tspan x="0" dy="13">&gt;</tspan><tspan x="0" dy="13">=</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">+</tspan><tspan x="0" dy="13">}</tspan><tspan x="0" dy="13">0</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13">1</tspan><tspan x="0" dy="13" fill="#d6ffe0">0</tspan></text></g></defs><style>.tpm{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}.tpf{animation:tpfall linear infinite}@keyframes tpfall{from{transform:translateY(-200px)}to{transform:translateY(263px)}}.tpflow{stroke-dasharray:3 12;animation:tpfl 2s linear infinite}@keyframes tpfl{to{stroke-dashoffset:-30}}.tprun{stroke-dasharray:90 910;animation:tprn 9s linear infinite}@keyframes tprn{to{stroke-dashoffset:-1000}}.tptk{animation:tptb 3s ease-in-out infinite}@keyframes tptb{0%,100%{opacity:.25}50%{opacity:1}}</style><path d="M22,243 V28 Q22,8 42,8 H818 Q838,8 838,28 V243" fill="none" stroke="#00ff41" stroke-opacity="0.3" stroke-width="1.5"/><path class="tprun" d="M22,243 V28 Q22,8 42,8 H818 Q838,8 838,28 V243" fill="none" stroke="#00ff41" stroke-width="2.5" stroke-linecap="round" pathLength="1000" filter="url(#tp-glow)"/><line class="tpflow" x1="22" y1="28" x2="22" y2="243" stroke="#00ff41" stroke-opacity="0.8" stroke-width="1.5" stroke-linecap="round"/><line class="tpflow" x1="838" y1="28" x2="838" y2="243" stroke="#00ff41" stroke-opacity="0.8" stroke-width="1.5" stroke-linecap="round"/><rect class="tptk" style="animation-delay:0.0s" x="18.5" y="56.5" width="7" height="7" fill="#00ff41" transform="rotate(45 22 60)"/><rect class="tptk" style="animation-delay:0.0s" x="834.5" y="56.5" width="7" height="7" fill="#00ff41" transform="rotate(45 838 60)"/><rect class="tptk" style="animation-delay:0.6s" x="18.5" y="176.5" width="7" height="7" fill="#00ff41" transform="rotate(45 22 180)"/><rect class="tptk" style="animation-delay:0.6s" x="834.5" y="176.5" width="7" height="7" fill="#00ff41" transform="rotate(45 838 180)"/><g opacity="0.65"><use href="#tp-cA" x="3" class="tpf" style="animation-duration:11.0s;animation-delay:-1.0s"/><use href="#tp-cC" x="3" class="tpf" style="animation-duration:14.0s;animation-delay:-6.0s"/><use href="#tp-cB" x="840" class="tpf" style="animation-duration:12.0s;animation-delay:-3.0s"/><use href="#tp-cA" x="840" class="tpf" style="animation-duration:16.0s;animation-delay:-9.0s"/></g><svg x="40.00" y="22.00" width="780.00" height="208.60" viewBox="0 0 860 230">
+  
+  <style>
+    .z1-m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
+    .z1-c{animation:z1-fallH linear infinite}
+    @keyframes z1-fallH{from{transform:translateY(-140px)}to{transform:translateY(250px)}}
+    .z1-run{stroke-dasharray:110 890;animation:z1-runH 6s linear infinite}
+    @keyframes z1-runH{to{stroke-dashoffset:-1000}}
+    .z1-run2{stroke-dasharray:40 960;stroke-dashoffset:-500;animation:z1-run2H 6s linear infinite}
+    @keyframes z1-run2H{to{stroke-dashoffset:-1500}}
+    .z1-gl{animation:z1-glH 5s steps(1) infinite}
+    @keyframes z1-glH{0%,88%{transform:translateX(0)}90%{transform:translateX(4px)}93%{transform:translateX(-3px)}95%,100%{transform:translateX(0)}}
+    .z1-bl{animation:z1-blH 2s ease-in-out infinite}
+    @keyframes z1-blH{50%{opacity:.35}}
+  </style>
+  <defs>
+    <clipPath id="z1-h-clip"><rect width="860" height="230" rx="20"/></clipPath>
+    <linearGradient id="z1-h-tail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#00ff41" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="z1-h-name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b6ffc8"/>
+      <stop offset="50%" stop-color="#00ff41"/>
+      <stop offset="100%" stop-color="#b6ffc8"/>
+    </linearGradient>
+    <radialGradient id="z1-h-dim" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0b110d" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#0b110d" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0b110d" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="z1-h-glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <g id="z1-h-A"><text class="z1-m" font-size="14" fill="url(#z1-h-tail)"><tspan x="0" dy="0">0</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">{</tspan><tspan x="0" dy="16">;</tspan><tspan x="0" dy="16">&lt;</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16" fill="#d6ffe0">0</tspan></text></g>
+    <g id="z1-h-B"><text class="z1-m" font-size="14" fill="url(#z1-h-tail)"><tspan x="0" dy="0">/</tspan><tspan x="0" dy="16">&gt;</tspan><tspan x="0" dy="16">=</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">+</tspan><tspan x="0" dy="16" fill="#d6ffe0">}</tspan></text></g>
+    <g id="z1-h-C"><text class="z1-m" font-size="14" fill="url(#z1-h-tail)"><tspan x="0" dy="0">1</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">*</tspan><tspan x="0" dy="16">:</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16" fill="#d6ffe0">#</tspan></text></g>
+    <g id="z1-h-D"><text class="z1-m" font-size="14" fill="url(#z1-h-tail)"><tspan x="0" dy="0">0</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">1</tspan><tspan x="0" dy="16">0</tspan><tspan x="0" dy="16">(</tspan><tspan x="0" dy="16">)</tspan><tspan x="0" dy="16" fill="#d6ffe0">1</tspan></text></g>
+  </defs>
+
+  <g clip-path="url(#z1-h-clip)">
+    <rect width="860" height="230" fill="#0b110d"/>
+    <g opacity="0.85">
+      <use href="#z1-h-A" x="16" class="z1-c" style="animation-duration:6s;animation-delay:-1s"/>
+      <use href="#z1-h-B" x="49" class="z1-c" style="animation-duration:8s;animation-delay:-4s"/>
+      <use href="#z1-h-C" x="82" class="z1-c" style="animation-duration:5s;animation-delay:-2s"/>
+      <use href="#z1-h-D" x="115" class="z1-c" style="animation-duration:7s;animation-delay:-6s"/>
+      <use href="#z1-h-A" x="148" class="z1-c" style="animation-duration:9s;animation-delay:-3s"/>
+      <use href="#z1-h-B" x="181" class="z1-c" style="animation-duration:6s;animation-delay:-5s"/>
+      <use href="#z1-h-C" x="214" class="z1-c" style="animation-duration:5s;animation-delay:-0.5s"/>
+      <use href="#z1-h-D" x="247" class="z1-c" style="animation-duration:8s;animation-delay:-2.5s"/>
+      <use href="#z1-h-A" x="280" class="z1-c" style="animation-duration:7s;animation-delay:-7s"/>
+      <use href="#z1-h-B" x="313" class="z1-c" style="animation-duration:6s;animation-delay:-1.5s"/>
+      <use href="#z1-h-C" x="346" class="z1-c" style="animation-duration:9s;animation-delay:-4.5s"/>
+      <use href="#z1-h-D" x="379" class="z1-c" style="animation-duration:5s;animation-delay:-3.5s"/>
+      <use href="#z1-h-A" x="412" class="z1-c" style="animation-duration:8s;animation-delay:-6s"/>
+      <use href="#z1-h-B" x="445" class="z1-c" style="animation-duration:7s;animation-delay:-0.8s"/>
+      <use href="#z1-h-C" x="478" class="z1-c" style="animation-duration:6s;animation-delay:-5.5s"/>
+      <use href="#z1-h-D" x="511" class="z1-c" style="animation-duration:9s;animation-delay:-2.2s"/>
+      <use href="#z1-h-A" x="544" class="z1-c" style="animation-duration:5s;animation-delay:-1.2s"/>
+      <use href="#z1-h-B" x="577" class="z1-c" style="animation-duration:7s;animation-delay:-3.8s"/>
+      <use href="#z1-h-C" x="610" class="z1-c" style="animation-duration:8s;animation-delay:-6.5s"/>
+      <use href="#z1-h-D" x="643" class="z1-c" style="animation-duration:6s;animation-delay:-0.3s"/>
+      <use href="#z1-h-A" x="676" class="z1-c" style="animation-duration:9s;animation-delay:-4.2s"/>
+      <use href="#z1-h-B" x="709" class="z1-c" style="animation-duration:5s;animation-delay:-2.8s"/>
+      <use href="#z1-h-C" x="742" class="z1-c" style="animation-duration:7s;animation-delay:-5.2s"/>
+      <use href="#z1-h-D" x="775" class="z1-c" style="animation-duration:6s;animation-delay:-1.8s"/>
+      <use href="#z1-h-A" x="808" class="z1-c" style="animation-duration:8s;animation-delay:-7.5s"/>
+      <use href="#z1-h-B" x="841" class="z1-c" style="animation-duration:9s;animation-delay:-3.2s"/>
+    </g>
+    <ellipse cx="430" cy="115" rx="370" ry="72" fill="url(#z1-h-dim)"/>
+  </g>
+
+  <rect x="1" y="1" width="858" height="228" rx="20" fill="none" stroke="#00ff41" stroke-opacity="0.22"/>
+  <rect class="z1-run" x="1" y="1" width="858" height="228" rx="20" fill="none" stroke="#00ff41" stroke-width="2.5" stroke-linecap="round" pathLength="1000" filter="url(#z1-h-glow)"/>
+  <rect class="z1-run2" x="1" y="1" width="858" height="228" rx="20" fill="none" stroke="#b6ffc8" stroke-width="1.5" stroke-linecap="round" pathLength="1000" stroke-opacity="0.7"/>
+
+  <text class="z1-m z1-gl" x="430" y="108" text-anchor="middle" font-size="40" font-weight="700" fill="#00ff41" opacity="0.55">Isaque Pereira Rocha</text>
+  <text class="z1-m" x="430" y="108" text-anchor="middle" font-size="40" font-weight="700" fill="url(#z1-h-name)" filter="url(#z1-h-glow)">Isaque Pereira Rocha</text>
+  <rect class="z1-bl" x="400" y="124" width="60" height="3" rx="1.5" fill="#00ff41"/>
+  <text class="z1-m" x="430" y="156" text-anchor="middle" font-size="14" fill="#7fdc96">&gt; desenvolvedor em formação · transformo ideias em sites, jogos e ferramentas</text>
+</svg></svg>
