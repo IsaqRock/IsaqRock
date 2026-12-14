@@ -17,8 +17,8 @@ ARQUIVOS
 README.md          página principal do perfil
 header.svg         cabeçalho com chuva de código
 divider.svg        divisor reto com fluxo de dígitos
-btn-linkedin.svg   botão do LinkedIn
-btn-email.svg      botão de e-mail
+btn-linkedin.svg   botão do LinkedIn (metade esquerda da linha)
+btn-email.svg      botão de e-mail (metade direita da linha)
 t-tecnologias.svg  título [ TECNOLOGIAS ]
 tecnologias.svg    painel das tecnologias
 t-sobre.svg        título [ SOBRE MIM ]
@@ -35,3 +35,13 @@ DICAS
   arquivo .svg correspondente com um editor de texto.
 - Se tiver arquivos antigos no repositório (tech.svg, radial.svg,
   t-agora.svg), pode apagar: não são mais usados.
+
+FUNDO PRETO/PRATA
+-----------------
+- Todas as imagens agora têm fundo grafite escuro e moldura prata, então
+  o perfil fica igual no tema claro e no escuro do GitHub.
+- O README.md usa uma única <p> com <br> entre as imagens, para elas
+  ficarem coladas, sem faixas brancas no meio.
+- O GitHub não permite mudar a cor de fundo da página por CSS; só dentro
+  das imagens. Por isso a margem de ~32px em volta do bloco continua na
+  cor do tema do GitHub.

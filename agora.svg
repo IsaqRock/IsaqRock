@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" aria-labelledby="a-t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-labelledby="a-t">
   <title id="a-t">Meu futuro: construindo sites, jogos e ferramentas; estudando TypeScript e lógica para jogos; ouvindo playlist de foco; jogando jogos de cartas e estratégia; procurando parcerias, feedback e projetos</title>
   <style>
     .m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
@@ -13,6 +13,10 @@
     .fl{stroke-dasharray:3 12;animation:flA 2s linear infinite}
     @keyframes flA{to{stroke-dashoffset:-30}}
   </style>
+  <!-- fundo preto/prata -->
+  <path d="M0 0H920V420H0Z" fill="#12161a"/>
+  <path d="M1 0V420M919 0V420" fill="none" stroke="#b9c1c9" stroke-width="2"/>
+  <g transform="translate(30 0)">
   <defs>
     <clipPath id="a-clip"><rect x="1" y="1" width="858" height="418" rx="20"/></clipPath>
     <linearGradient id="a-tail" x1="0" y1="0" x2="0" y2="1">
@@ -104,5 +108,6 @@
     <text x="104" y="224">Playlist de foco para codar</text>
     <text x="534" y="304">Jogos de cartas e estratégia</text>
     <text x="104" y="384">Parcerias, feedback e projetos</text>
+  </g>
   </g>
 </svg>

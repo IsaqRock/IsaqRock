@@ -1,10 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 30" width="420" height="30" role="img" aria-labelledby="ft">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 68" width="920" height="68" role="img" aria-labelledby="ft">
   <title id="ft">Feito com café e muito console.log()</title>
   <style>
     .m{font-family:ui-monospace,SFMono-Regular,Consolas,'Courier New',monospace}
     .b{animation:bF 1s steps(1) infinite}
     @keyframes bF{50%{opacity:0}}
   </style>
+  <!-- fundo preto/prata -->
+  <path d="M0 0V46A22 22 0 0 0 22 68H898A22 22 0 0 0 920 46V0Z" fill="#12161a"/>
+  <path d="M1 0V46A21 21 0 0 0 22 67H898A21 21 0 0 0 919 46V0" fill="none" stroke="#b9c1c9" stroke-width="2"/>
+  <g transform="translate(250 16)">
   <text class="m" x="210" y="19" text-anchor="middle" font-size="13" textLength="300" lengthAdjust="spacing"><tspan fill="#00ff41">&gt; </tspan><tspan fill="#7fdc96">feito com café e muito console.log()</tspan></text>
   <rect class="b" x="364" y="7" width="8" height="15" fill="#00ff41"/>
+  </g>
 </svg>
